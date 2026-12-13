@@ -42,7 +42,7 @@
 <main>
   <div class="brand">plotlist<span>.</span></div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective 12 December 2026</p>
+  <p class="updated">Effective 13 December 2026</p>
 
   <div class="summary">
     <strong>In short</strong>
@@ -66,9 +66,9 @@
     <tr><th>What</th><th>Details</th><th>Why</th></tr>
     <tr><td>Account</td><td>An account ID, and the email address Apple shares with us (often a private relay address if you chose “Hide My Email”).</td><td>To create your account and sign you in.</td></tr>
     <tr><td>Username</td><td>The @username you choose.</td><td>So friends can find you.</td></tr>
-    <tr><td>Profile picture</td><td>A photo you choose, cropped to a square and shrunk to at most 512 × 512 pixels. Optional.</td><td>To show next to your username.</td></tr>
+    <tr><td>Profile picture</td><td>A photo you choose, cropped on your device to the part you pick and shrunk to at most 512 × 512 pixels. Optional.</td><td>To show next to your username.</td></tr>
     <tr><td>Your diary</td><td>What you watched and when, episode progress, star ratings, rankings and the comparisons behind them, your watchlist, reviews, and titles you spotlight.</td><td>To sync between your devices and to show friends (see below).</td></tr>
-    <tr><td>Posts, comments and reactions</td><td>Thoughts you share and the movie, show or episode you tag; comments you write and reactions you leave on posts and reviews.</td><td>To show your friends.</td></tr>
+    <tr><td>Posts, comments and reactions</td><td>Thoughts you share and the movie, show or episode you tag; comments you write and reactions you leave on posts, reviews, and friends' viewings and ratings.</td><td>To show your friends.</td></tr>
     <tr><td>Notifications</td><td>If you turn notifications on: a code from Apple for each phone, and which kinds of notification you want.</td><td>To tell you about friend requests, comments, reactions and friends' posts and reviews. The phone's code is removed when you sign out.</td></tr>
     <tr><td>Friends</td><td>Friend requests, friendships and people you block.</td><td>So friends see each other's activity and blocked people don't.</td></tr>
     <tr><td>Reports</td><td>What you report, the reason, and any note you add.</td><td>So moderators can review content that breaks the community rules.</td></tr>
@@ -81,7 +81,7 @@
   <p>Everything in your account, on any device where you sign in.</p>
   <h3>Your friends</h3>
   <p>People you have accepted as friends can see your username and picture, what you watch and rate, your rankings' top titles, and your reviews and posts. You can switch off <em>Friends can see my diary</em> in Profile; your reviews and posts still show unless you set them to <em>Only me</em>. Anything set to <em>Only me</em> is never shown to anyone else.</p>
-  <p>When you comment on or react to a friend's post or review, the person who wrote it and their friends who can see it also see your comment or reaction, with your username and picture.</p>
+  <p>When you comment on or react to a friend's post, review, viewing or rating, the person it belongs to and their friends who can see it also see your comment or reaction, with your username and picture.</p>
   <h3>Other Plotlist users</h3>
   <p>Anyone signed in can find your username and picture by searching for your username, and can send you a friend request. They can't see your diary, reviews or posts unless you become friends. People you block can't find you or see anything of yours, and you won't see theirs.</p>
   <h3>Everyone, anonymously</h3>
@@ -95,12 +95,18 @@
   <h2 id="trailers">Trailers</h2>
   <p>When you tap <strong>Trailer</strong> on a movie or show, the trailer plays inside Plotlist in YouTube's privacy-enhanced player (youtube-nocookie.com). Nothing from YouTube loads until you tap. While it plays, YouTube (Google) may collect information such as your device and how you use the video, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Plotlist doesn't receive that information and doesn't tell YouTube who you are. The player keeps nothing on your device after you close it. Links in the player, such as "Watch on YouTube", open outside Plotlist.</p>
 
+  <h2 id="where-to-watch">Where to watch</h2>
+  <p>A title's page can show the services where it's available to stream, rent or buy. The list of services comes from JustWatch, provided through TMDB. Links that open a service straight on the title come from the Streaming Availability API by Movie of the Night. For those links, our server sends Movie of the Night only the title's ID (its IMDb number) and keeps the answer for up to 7 days so it can be reused. Neither request includes who you are. Both lists cover every country, and the app picks your country on your device, so your country isn't sent to us.</p>
+  <p>To put the apps you have first, the app checks on your device which streaming apps are installed. Services you choose to hide are saved on your device only. Neither is sent to us or anyone else.</p>
+  <p>When you tap a service, Plotlist opens that service's app or website on the title, or a search for the title's name. If you don't have the app, it opens the app's page in the App Store. The Plex button opens Plex with a search for the title's name. What happens in those apps and sites is covered by their own privacy policies.</p>
+  <p class="muted">Streaming availability information is provided by <a href="https://www.movieofthenight.com/about/api">Streaming Availability API by Movie of the Night</a>.</p>
+
   <h2>Where your data is stored</h2>
   <p>Account data is stored with Supabase, our hosting provider, which processes it on our behalf to run Plotlist and for no other purpose. Data travels between the app and the server over encrypted connections (HTTPS), and the database only lets each account read and change its own data; everything about other people goes through checks for friendship, privacy settings and blocks.</p>
   <p>Sign in with Apple is provided by Apple; Apple's privacy policy applies to that sign-in.</p>
 
   <h2>How long we keep it</h2>
-  <p>We keep your account data for as long as you have an account. When you delete a single item (a viewing, rating, review or post), it disappears from the app and from your friends right away and is marked as deleted on our server, so your other devices remove it too. The deleted item stays in our database, hidden, until you delete your account, which erases it completely. A replaced profile picture is deleted straight away. Deleting a post or review also deletes its comments and reactions. You can delete your own comments, and any comment on your posts and reviews. Reports are kept while they are reviewed and for as long as both accounts involved exist.</p>
+  <p>We keep your account data for as long as you have an account. When you delete a single item (a viewing, rating, review or post), it disappears from the app and from your friends right away and is marked as deleted on our server, so your other devices remove it too. The deleted item stays in our database, hidden, until you delete your account, which erases it completely. A replaced profile picture is deleted straight away. Deleting a post, review, viewing or rating also deletes its comments and reactions. You can delete your own comments, and any comment on your posts, reviews, viewings and ratings. Reports are kept while they are reviewed and for as long as both accounts involved exist.</p>
 
   <h2>Deleting your account</h2>
   <p>In the app, go to <strong>Profile → Account → Delete account</strong>. This permanently deletes your account and everything stored with it on our server: your diary, ratings, rankings, reviews, posts, comments, reactions, profile picture, friendships, blocks, notification settings and reports you made. It can't be undone. The copy on your device is erased too. Signing out instead keeps your account and leaves your data on the device.</p>
@@ -122,9 +128,9 @@
   <p>If we change this policy, we'll update the date at the top. If a change affects how we use data you've already given us, we'll tell you in the app before it takes effect.</p>
 
   <h2>Contact</h2>
-  <p>David Nicolas — <a href="mailto:plotlist.2026@gmail.com">plotlist.2026@gmail.com</a></p>
+  <p>David Nicolas and Kyani Rameau — <a href="mailto:plotlist.2026@gmail.com">plotlist.2026@gmail.com</a></p>
 
-  <footer>Plotlist · Privacy Policy · Effective 12 December 2026</footer>
+  <footer>Plotlist · Privacy Policy · Effective 13 December 2026</footer>
 </main>
 </body>
 </html>
